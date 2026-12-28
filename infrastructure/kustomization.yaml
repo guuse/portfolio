@@ -17,4 +17,4 @@ resources:
 images:
   - name: ghcr.io/guuse/portfolio
     newName: ghcr.io/guuse/portfolio
-    newTag: 401beb12611a602bb109f3445ac6a484af04b2d4
+    newTag: 9b7df78a1abe385f107a83cc71488642e26306f7
